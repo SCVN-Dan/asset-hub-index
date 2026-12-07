@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "exportedAt": "2026-12-07T08:48:40.114Z",
+  "exportedAt": "2026-12-07T14:36:44.837Z",
   "exportedBy": "SCVN-Dan",
   "types": "fbx,texture,sprite,material,audio,prefab,vfx,animation,font,tmpFont",
   "repos": [
@@ -410,6 +410,6 @@
       "commits": 1
     }
   ],
-  "thumbs": 26392,
-  "stats": 19513
+  "thumbs": 26918,
+  "stats": 19924
 }
